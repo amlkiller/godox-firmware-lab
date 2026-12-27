@@ -91,14 +91,14 @@
 <table>
   <tr>
     <td align="center" width="120">
-      <a href="https://scrm.s9vc.cn" target="_blank" rel="noopener noreferrer">
+      <a href="https://example.com" target="_blank" rel="noopener noreferrer">
         <img alt="绘星所-免费二摄工具箱" src="docs/images/sponsor_huixingsuo.jpg" width="92" style="border-radius:10px;">
       </a>
     </td>
     <td>
-      <a href="https://scrm.s9vc.cn" target="_blank" rel="noopener noreferrer"><b>绘星所 - 免费二摄工具箱</b></a><br>
+      <a href="https://example.com" target="_blank" rel="noopener noreferrer"><b>绘星所 - 免费二摄工具箱</b></a><br>
       个人主页托管 · 一键生成接单图 · 面向二次元摄影师的免费实用工具箱<br>
-      🔗 访问地址：<a href="https://scrm.s9vc.cn" target="_blank" rel="noopener noreferrer">https://scrm.s9vc.cn</a>
+      🔗 访问地址：<a href="https://example.com" target="_blank" rel="noopener noreferrer">https://scrm.s9vc.cn</a>
     </td>
   </tr>
 </table>
